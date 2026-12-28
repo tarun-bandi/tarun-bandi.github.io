@@ -12,6 +12,17 @@ type Chart = {
 
 const charts: Chart[] = [
   {
+    id: 'darnold-rams',
+    file: 'darnold/index.html',
+    preview: 'darnold/cover.jpg',
+    title: 'Film room · Sam Darnold’s four picks',
+    summary: 'Rams 21, Seahawks 19 · November 16, 2025. Watch all four interceptions from the All-22 angle. Follow Kamren Kinchens on both first-down picks and see how the rush changes two third-down throws. 1 min 36 sec.',
+    sources: [
+      { label: 'All-22 clips via Field Gulls', url: 'https://www.fieldgulls.com/seattle-seahawks-game-analysis/24480958/seahawks-all-22-review-good-and-bad-from-seattle-loss-vs-rams' },
+      { label: 'NFL gamebook', url: 'https://static.www.nfl.com/image/upload/v1763368604/gamecenter/f7f5e479-311e-11f0-b670-ae1250fadad1.pdf' },
+    ],
+  },
+  {
     id: 'steelers-panthers-five-interceptions',
     file: 'film/index.html',
     preview: 'film/cover.jpg',

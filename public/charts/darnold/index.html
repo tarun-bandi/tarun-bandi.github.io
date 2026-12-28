@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sam Darnold’s four interceptions | Tarun Bandi</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c141e;color:#fff;font:16px/1.5 system-ui,sans-serif}main{max-width:1250px;margin:auto;padding:3vw}a{color:#ffd451;text-underline-offset:4px}header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;color:#aeef54;font-weight:700;font-size:14px}h1{font:normal clamp(34px,5vw,62px)/1.1 Georgia,serif;letter-spacing:-.04em;margin:22px 0}section{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px}video{width:100%;display:block;background:black;aspect-ratio:960/688}button{display:block;width:100%;text-align:left;border:0;border-top:1px solid #3e4955;background:transparent;color:white;font:600 17px/1.45 system-ui;padding:13px;cursor:pointer}button span{display:block;color:#a4b2c2;font:600 13px/1.7 monospace}button[aria-current=true],button:hover{background:#192737;box-shadow:inset 3px 0 #aeef54}button[aria-current=true] span{color:#aeef54}p,footer{color:#bec9d6}footer{font-size:14px;margin:14px 0}footer a{display:inline-block;margin-right:15px}p{margin:12px 0}strong{color:#aeef54}@media(max-width:850px){section{display:block}button{padding:9px}main{padding:16px}video{width:100vw;margin-left:-16px}header{font-size:12px}}
+</style>
+<main>
+<header><a href="/#darnold-rams">← Tarun Bandi / Sports Charts</a><span>NOV 16, 2025 &nbsp; SEA 19 · LA 21</span></header>
+<h1>How the Rams picked off Sam Darnold</h1>
+<section>
+<div><video controls playsinline preload="metadata" poster="cover.jpg" src="four-picks.mp4" aria-label="All-22 film with written analysis of Sam Darnold’s four interceptions"></video>
+<p><strong>Green</strong> marks Seattle. <span style="color:#ffd451">Gold</span> marks the Rams. The silent clips run at half speed with three annotated pauses per play.</p></div>
+<nav aria-label="Jump to interception">
+<button data-t="0"><span>00:00 · Q1 10:59</span>1. Kinchens undercuts Kupp</button>
+<button data-t="24.4"><span>00:24 · Q3 14:19</span>2. Durant owns the sideline</button>
+<button data-t="46.8"><span>00:47 · Q3 1:15</span>3. Kinchens switches routes</button>
+<button data-t="71.2"><span>01:11 · Q4 10:55</span>4. Williams closes on Arroyo</button>
+<p>Compare the two first-down picks. On the first, Kinchens starts inside and cuts across Kupp. On the third, he helps on a deeper route before breaking toward Arroyo. Both times, look one defender beyond the target.</p>
+</nav></section>
+<footer>All-22 excerpts via <a href="https://www.fieldgulls.com/seattle-seahawks-game-analysis/24480958/seahawks-all-22-review-good-and-bad-from-seattle-loss-vs-rams">Alexandre Castro · Field Gulls</a>
+<a href="https://www.threads.com/@alexandre.acastro/post/DRTTRmskrbC">Clip 1</a> <a href="https://www.threads.com/@alexandre.acastro/post/DRTTaf9EWac">Clip 2</a> <a href="https://www.threads.com/@alexandre.acastro/post/DRTToXBjeBR">Clip 3</a> <a href="https://www.threads.com/@alexandre.acastro/post/DRTT9Okj9pR">Clip 4</a> <a href="https://static.www.nfl.com/image/upload/v1763368604/gamecenter/f7f5e479-311e-11f0-b670-ae1250fadad1.pdf">NFL gamebook</a></footer>
+<script>
+const v=document.querySelector('video'), buttons=[...document.querySelectorAll('button')];
+for(const b of buttons)b.onclick=()=>{v.currentTime=Number(b.dataset.t);v.play()};
+v.ontimeupdate=()=>buttons.forEach((b,i)=>b.setAttribute('aria-current',String(v.currentTime>=+b.dataset.t&&(!buttons[i+1]||v.currentTime<+buttons[i+1].dataset.t))));
+</script>
+</html>
