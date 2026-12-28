@@ -2,6 +2,7 @@ import './portfolio.css'
 
 type Chart = {
   file: string
+  preview?: string
   title: string
   summary: string
   id?: string
@@ -12,9 +13,10 @@ type Chart = {
 const charts: Chart[] = [
   {
     id: 'steelers-panthers-five-interceptions',
-    file: 'steelers-panthers-five-interceptions.svg',
-    title: 'Five Steelers picks, play by play',
-    summary: 'Carolina 16, Pittsburgh 6 · December 27, 2026. Will Howard threw four interceptions and Drew Allar threw the fifth. A tipped pass and a slip by DK Metcalf help explain why three throws to the same receiver ended up in three different defenders’ hands.',
+    file: 'film/index.html',
+    preview: 'film/cover.jpg',
+    title: 'Film room · All five Steelers interceptions',
+    summary: 'Carolina 16, Pittsburgh 6 · December 27, 2026. Watch all five plays at half speed with annotated freeze-frames. Jump to the tipped ball, Metcalf’s slip or either of Mike Jackson’s picks. 1 min 40 sec.',
     sources: [
       { label: 'NFL gamebook', url: 'https://static.www.nfl.com/image/upload/v1798406351/gamecenter/ac9e330f-4feb-11f1-abca-2c54536568a9.pdf' },
       { label: 'Panthers interviews', url: 'https://www.panthers.com/news/five-interception-day-fuels-a-dominant-defensive-performance-against-the-steelers' },
@@ -91,8 +93,8 @@ export default function App() {
 
           return (
             <article className="gallery-card" id={chart.id} key={chart.file}>
-              <a className="gallery-preview" href={url} aria-label={`View full chart: ${chart.title}`}>
-                <img src={url} alt="" />
+              <a className="gallery-preview" href={url} aria-label={`View: ${chart.title}`}>
+                <img src={chart.preview ? `${import.meta.env.BASE_URL}charts/${chart.preview}` : url} alt="" />
               </a>
               <div className="gallery-copy">
                 <h2><a href={url}>{chart.title} <span aria-hidden="true">↗</span></a></h2>

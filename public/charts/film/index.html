@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Five Steelers interceptions | Tarun Bandi</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c141e;color:#fff;font:16px/1.5 system-ui,sans-serif}main{max-width:1250px;margin:auto;padding:3vw}a{color:#55e7ff;text-underline-offset:4px}header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;color:#ffce39;font-weight:700;font-size:14px}h1{font:normal clamp(34px,5vw,62px)/1.1 Georgia,serif;letter-spacing:-.04em;margin:22px 0}section{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px}video{width:100%;display:block;background:black;aspect-ratio:960/688}button{display:block;width:100%;text-align:left;border:0;border-top:1px solid #3e4955;background:transparent;color:white;font:600 17px/1.45 system-ui;padding:13px;cursor:pointer}button span{display:block;color:#a4b2c2;font:600 13px/1.7 monospace}button[aria-current=true],button:hover{background:#192737;box-shadow:inset 3px 0 #ffce39}button[aria-current=true] span{color:#ffce39}p,footer{color:#bec9d6}footer{font-size:14px;margin:14px 0}footer a{display:inline-block;margin-right:15px}p{margin:12px 0}strong{color:#ffce39}@media(max-width:850px){section{display:block}button{padding:9px}main{padding:16px}video{width:100vw;margin-left:-16px}header{font-size:12px}}
+</style>
+<main>
+<header><a href="/#steelers-panthers-five-interceptions">← Tarun Bandi / Sports Charts</a><span>DEC 27, 2026 &nbsp; CAR 16 · PIT 6</span></header>
+<h1>Five interceptions in Pittsburgh</h1>
+<section>
+<div><video controls playsinline preload="metadata" poster="cover.jpg" src="five-picks.mp4" aria-label="Half-speed film with written analysis and player markings"></video>
+<p><strong>Gold</strong> marks Pittsburgh and the ball. <span style="color:#55e7ff">Blue</span> marks Carolina. Each play runs at half speed and pauses for the annotations. Silent video.</p></div>
+<nav aria-label="Jump to interception">
+<button data-t="0"><span>00:00 · Q1 13:29</span>1. Jackson reads the stack</button>
+<button data-t="24"><span>00:24 · Q1 3:40</span>2. Phillips tips it to Lloyd</button>
+<button data-t="47.34"><span>00:47 · Q3 2:44</span>3. Jackson cuts across</button>
+<button data-t="63.88"><span>01:04 · Q4 12:02</span>4. Metcalf loses his footing</button>
+<button data-t="80.21"><span>01:20 · Q4 0:25</span>5. Moehrig closes the middle</button>
+<p>Howard targeted Metcalf on picks two through four. Watch who wins first on each play — a pass rusher, a corner crossing the route, then a corner who stays upright.</p>
+</nav></section>
+<footer>Broadcast excerpts from FOX via <a href="https://www.nfl.com/videos/panthers-best-defensive-plays-from-5-int-game-vs-steelers-week-16">NFL highlights</a>
+<a href="https://static.www.nfl.com/image/upload/v1798406351/gamecenter/ac9e330f-4feb-11f1-abca-2c54536568a9.pdf">NFL gamebook</a>
+<a href="https://www.panthers.com/news/five-interception-day-fuels-a-dominant-defensive-performance-against-the-steelers">Player interviews</a>
+<a href="../steelers-panthers-five-interceptions.svg">Return chart</a></footer>
+</main>
+<script>
+const v=document.querySelector('video'), buttons=[...document.querySelectorAll('button')];
+for(const b of buttons)b.onclick=()=>{v.currentTime=Number(b.dataset.t);v.play()};
+v.ontimeupdate=()=>buttons.forEach((b,i)=>b.setAttribute('aria-current',String(v.currentTime>=+b.dataset.t&&(!buttons[i+1]||v.currentTime<+buttons[i+1].dataset.t))));
+</script>
+</html>
