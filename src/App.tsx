@@ -11,6 +11,16 @@ type Chart = {
 
 const charts: Chart[] = [
   {
+    id: 'steelers-panthers-five-interceptions',
+    file: 'steelers-panthers-five-interceptions.svg',
+    title: 'Five Steelers picks, play by play',
+    summary: 'Carolina 16, Pittsburgh 6 · December 27, 2026. Will Howard threw four interceptions and Drew Allar threw the fifth. A tipped pass and a slip by DK Metcalf help explain why three throws to the same receiver ended up in three different defenders’ hands.',
+    sources: [
+      { label: 'NFL gamebook', url: 'https://static.www.nfl.com/image/upload/v1798406351/gamecenter/ac9e330f-4feb-11f1-abca-2c54536568a9.pdf' },
+      { label: 'Panthers interviews', url: 'https://www.panthers.com/news/five-interception-day-fuels-a-dominant-defensive-performance-against-the-steelers' },
+    ],
+  },
+  {
     id: 'nfl-qb-late-game-records',
     file: 'nfl-qb-late-game-records.png',
     title: 'Down in the final eight',
